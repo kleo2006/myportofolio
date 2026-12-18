@@ -13,3 +13,39 @@ export const CERTIFICATION = {
   image: '/certificates/udemy-fullstack-certificate.jpg',
   pdfUrl: '/certificates/udemycertificate.pdf',
 };
+
+export const SEO_CERTIFICATIONS = [
+  {
+    id: 'on-page',
+    title: 'On-Page SEO and AI Search Essentials with Semrush',
+    issuer: 'Semrush Academy',
+    instructors: 'Alex Lindley, Rita Cidre',
+    expires: '22.11.2027',
+    credentialId: '4eca3c1455',
+    image: '/certificates/semrush-on-page-seo.webp',
+    pdfUrl: '/certificates/kleo-fili_onpage_seo.pdf',
+    viewUrl: 'https://static.semrush.com/academy/certificates/4eca3c1455/kleo-fili_25.pdf',
+  },
+  {
+    id: 'technical',
+    title: 'Technical SEO and AI Search Essentials with Semrush',
+    issuer: 'Semrush Academy',
+    instructors: 'Rita Cidre, Rosa Amato',
+    expires: '25.11.2027',
+    credentialId: '7c8d0ab1a8',
+    image: '/certificates/semrush-technical-seo.webp',
+    pdfUrl: '/certificates/kleo-fili_technical_seo.pdf',
+    viewUrl: 'https://static.semrush.com/academy/certificates/7c8d0ab1a8/kleo-fili_25.pdf',
+  },
+  {
+    id: 'off-page',
+    title: 'Off-Page SEO and AI Search Essentials with Semrush',
+    issuer: 'Semrush Academy',
+    instructors: 'Brian Dean, Rita Cidre',
+    expires: '07.12.2027',
+    credentialId: 'c11104b0b4',
+    image: '/certificates/semrush-off-page-seo.webp',
+    pdfUrl: '/certificates/kleo-fili_off_page_seo.pdf',
+    viewUrl: 'https://static.semrush.com/academy/certificates/c11104b0b4/kleo-fili_25.pdf',
+  },
+];

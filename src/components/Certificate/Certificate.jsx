@@ -1,5 +1,5 @@
 import { memo } from 'react';
-import { CERTIFICATION } from '../../data/certification';
+import { CERTIFICATION, SEO_CERTIFICATIONS } from '../../data/certification';
 import { useScrollReveal } from '../../hooks/useScrollReveal';
 import './Certificate.css';
 
@@ -112,6 +112,51 @@ function Certificate() {
             </div>
           </div>
         </div>
+
+        <h3 className="certificate__subhead">SEO certifications</h3>
+        <ul className="certificate__grid">
+          {SEO_CERTIFICATIONS.map((cert) => (
+            <li key={cert.id} className="certificate__card">
+              <div className="certificate__card-media">
+                <img
+                  src={cert.image}
+                  alt={`${cert.title} certificate from ${cert.issuer}`}
+                  className="certificate__card-image"
+                  width="1287"
+                  height="910"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </div>
+              <div className="certificate__card-body">
+                <span className="certificate__eyebrow">{cert.issuer}</span>
+                <h4 className="certificate__card-title">{cert.title}</h4>
+                <p className="certificate__credential-id">
+                  ID <span>{cert.credentialId}</span> · Expires{' '}
+                  <span>{cert.expires}</span>
+                </p>
+                <div className="certificate__actions">
+                  <a
+                    href={cert.pdfUrl}
+                    className="certificate__btn certificate__btn--primary"
+                    download
+                  >
+                    <DownloadIcon />
+                    Download PDF
+                  </a>
+                 <a
+  href={cert.viewUrl || cert.pdfUrl}
+  className="certificate__btn certificate__btn--ghost"
+  target="_blank"
+  rel="noreferrer"
+>
+  View on Semrush
+</a>
+                </div>
+              </div>
+            </li>
+          ))}
+        </ul>
       </div>
     </section>
   );
